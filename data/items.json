@@ -159,6 +159,22 @@
       "image": "",
       "owner": "Casardas",
       "visibility": "Synlig"
+    },
+    {
+      "name": "Thunder Tusk",
+      "image": "https://amazingraven.github.io/DnD-Portal/data/images/1796386554002-gemini_generated_image_5td0ne5td0ne5td0.jpg",
+      "rarity": "",
+      "owner": "",
+      "visibility": "Skjult",
+      "description": ""
+    },
+    {
+      "name": "Talos Final Sacrifice",
+      "image": "https://amazingraven.github.io/DnD-Portal/data/images/1796386582429-gemini_generated_image_clii8cclii8cclii.jpg",
+      "rarity": "",
+      "owner": "",
+      "visibility": "Skjult",
+      "description": ""
     }
   ]
 }
